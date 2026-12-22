@@ -67,7 +67,7 @@ CREATE TABLE `customer` (
 
 LOCK TABLES `customer` WRITE;
 /*!40000 ALTER TABLE `customer` DISABLE KEYS */;
-INSERT INTO `customer` VALUES (1,'CS001','Giuseppe','Giuliani','via cruillas','Palermo',347689),(2,'CS002','Antonio','FRGT','viale delle scienze','Palermo',45678),(3,'CS003','Luca','Aliotto','capaci','Capaci',34567),(5,'CS004','dfr','sdfv','si','pa',345),(6,'CS005','gtyfjhl','lihhio','uyt','pa',6789),(7,'CS006','FDSF','we','pa','pa',56777),(8,'CS007','HRTG','VV','pa','pa',6789),(9,'CS008','ADERT','DERF','PA','PA',56678);
+INSERT INTO `customer` VALUES (1,'CS001','Mario','Rossi','Via di Esempio 1','Palermo',910000001),(2,'CS002','Anna','Bianchi','Via di Esempio 2','Palermo',910000002),(3,'CS003','Luca','Verdi','Via di Esempio 3','Palermo',910000003),(5,'CS004','Sara','Neri','Via di Esempio 4','Palermo',910000004),(6,'CS005','Paolo','Gallo','Via di Esempio 5','Palermo',910000005),(7,'CS006','Elena','Costa','Via di Esempio 6','Palermo',910000006),(8,'CS007','Marco','Greco','Via di Esempio 7','Palermo',910000007),(9,'CS008','Giulia','Conti','Via di Esempio 8','Palermo',910000008);
 /*!40000 ALTER TABLE `customer` ENABLE KEYS */;
 UNLOCK TABLES;
 
